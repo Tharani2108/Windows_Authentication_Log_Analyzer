@@ -1,0 +1,198 @@
+=====================================================
+      WINDOWS AUTHENTICATION LOG ANALYSIS REPORT
+=====================================================
+
+1. AUTHENTICATION SUMMARY
+-----------------------------------------------------
+Total Authentication Events : 20
+Successful Logins           : 8
+Failed Logins               : 10
+Administrator Logins        : 1
+Explicit Credential Usage   : 1
+
+2. EVENT ID STATISTICS
+-----------------------------------------------------
+Event ID 4624 : 8 Event(s)
+Event ID 4625 : 10 Event(s)
+Event ID 4648 : 1 Event(s)
+Event ID 4672 : 1 Event(s)
+
+3. SECURITY ALERTS
+-----------------------------------------------------
+Timestamp : 2026-07-20 09:05:18
+Username  : john
+Event ID  : 4625
+Source IP : 192.168.1.10
+Severity  : High
+Reason    : Multiple failed login attempts may indicate a brute-force attack.
+-----------------------------------------------------
+Timestamp : 2026-07-20 09:05:45
+Username  : john
+Event ID  : 4625
+Source IP : 192.168.1.10
+Severity  : High
+Reason    : Multiple failed login attempts may indicate a brute-force attack.
+-----------------------------------------------------
+Timestamp : 2026-07-20 09:06:20
+Username  : john
+Event ID  : 4625
+Source IP : 192.168.1.10
+Severity  : High
+Reason    : Multiple failed login attempts may indicate a brute-force attack.
+-----------------------------------------------------
+Timestamp : 2026-07-20 09:20:42
+Username  : bob
+Event ID  : 4625
+Source IP : 172.16.0.15
+Severity  : High
+Reason    : Multiple failed login attempts may indicate a brute-force attack.
+-----------------------------------------------------
+Timestamp : 2026-07-20 09:30:05
+Username  : administrator
+Event ID  : 4672
+Source IP : 10.0.0.5
+Severity  : Medium
+Reason    : Administrator login detected.
+-----------------------------------------------------
+Timestamp : 2026-07-20 09:35:12
+Username  : alice
+Event ID  : 4648
+Source IP : 172.16.0.12
+Severity  : Medium
+Reason    : Explicit credentials were used.
+-----------------------------------------------------
+Timestamp : 2026-07-20 09:45:40
+Username  : charlie
+Event ID  : 4625
+Source IP : 192.168.1.20
+Severity  : High
+Reason    : Multiple failed login attempts may indicate a brute-force attack.
+-----------------------------------------------------
+Timestamp : 2026-07-20 09:46:15
+Username  : charlie
+Event ID  : 4625
+Source IP : 192.168.1.20
+Severity  : High
+Reason    : Multiple failed login attempts may indicate a brute-force attack.
+-----------------------------------------------------
+Timestamp : 2026-07-20 10:05:50
+Username  : emma
+Event ID  : 4625
+Source IP : 192.168.1.30
+Severity  : High
+Reason    : Multiple failed login attempts may indicate a brute-force attack.
+-----------------------------------------------------
+Timestamp : 2026-07-20 10:06:18
+Username  : emma
+Event ID  : 4625
+Source IP : 192.168.1.30
+Severity  : High
+Reason    : Multiple failed login attempts may indicate a brute-force attack.
+-----------------------------------------------------
+Timestamp : 2026-07-20 10:07:01
+Username  : emma
+Event ID  : 4625
+Source IP : 192.168.1.30
+Severity  : High
+Reason    : Multiple failed login attempts may indicate a brute-force attack.
+-----------------------------------------------------
+Timestamp : 2026-07-20 10:08:26
+Username  : emma
+Event ID  : 4625
+Source IP : 192.168.1.30
+Severity  : High
+Reason    : Multiple failed login attempts may indicate a brute-force attack.
+-----------------------------------------------------
+
+4. EVENTS REQUIRING MONITORING
+-----------------------------------------------------
+User      : john
+Event ID  : 4625
+Source IP : 192.168.1.10
+Status    : Monitor Activity
+-----------------------------------------------------
+User      : john
+Event ID  : 4625
+Source IP : 192.168.1.10
+Status    : Monitor Activity
+-----------------------------------------------------
+User      : john
+Event ID  : 4625
+Source IP : 192.168.1.10
+Status    : Monitor Activity
+-----------------------------------------------------
+User      : bob
+Event ID  : 4625
+Source IP : 172.16.0.15
+Status    : Monitor Activity
+-----------------------------------------------------
+User      : administrator
+Event ID  : 4672
+Source IP : 10.0.0.5
+Status    : Monitor Activity
+-----------------------------------------------------
+User      : alice
+Event ID  : 4648
+Source IP : 172.16.0.12
+Status    : Monitor Activity
+-----------------------------------------------------
+User      : charlie
+Event ID  : 4625
+Source IP : 192.168.1.20
+Status    : Monitor Activity
+-----------------------------------------------------
+User      : charlie
+Event ID  : 4625
+Source IP : 192.168.1.20
+Status    : Monitor Activity
+-----------------------------------------------------
+User      : emma
+Event ID  : 4625
+Source IP : 192.168.1.30
+Status    : Monitor Activity
+-----------------------------------------------------
+User      : emma
+Event ID  : 4625
+Source IP : 192.168.1.30
+Status    : Monitor Activity
+-----------------------------------------------------
+User      : emma
+Event ID  : 4625
+Source IP : 192.168.1.30
+Status    : Monitor Activity
+-----------------------------------------------------
+User      : emma
+Event ID  : 4625
+Source IP : 192.168.1.30
+Status    : Monitor Activity
+-----------------------------------------------------
+
+5. RECOMMENDED ACTIONS
+-----------------------------------------------------
+HIGH Severity
+- Investigate the affected user account immediately.
+- Check the source IP address.
+- Reset the account password if compromise is suspected.
+- Escalate the incident to the SOC Tier-2 team.
+
+MEDIUM Severity
+- Verify administrator or privileged account activity.
+- Confirm that the login was authorized.
+- Continue monitoring the account.
+
+LOW Severity
+- Record the event for future analysis.
+- Continue routine monitoring.
+- No immediate action is required.
+
+INFORMATIONAL
+- Authentication activity appears normal.
+- No action is required.
+
+6. FINAL SECURITY RECOMMENDATION
+-----------------------------------------------------
+Medium and/or High severity authentication events were detected.
+Investigate all generated alerts immediately.
+Verify privileged account activity.
+Review suspicious source IP addresses.
+Continue monitoring authentication logs for unusual behaviour.
